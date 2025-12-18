@@ -1,17 +1,11 @@
-# Virtual environment
-venv/
-
-# Python
-__pycache__/
-*.pyc
-
-# YOLO / ML large files
-*.pt
-*.weights
-*.onnx
-runs/
-models/
-datasets/
-
-# OS
-.DS_Store
+echo venv/ > .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo *.pt >> .gitignore
+echo *.weights >> .gitignore
+echo *.onnx >> .gitignore
+echo runs/ >> .gitignore
+echo datasets/ >> .gitignore
+echo data/images/ >> .gitignore
+echo data/videos/ >> .gitignore
+echo .DS_Store >> .gitignore
