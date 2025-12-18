@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# YOLO / ML
+*.pt
+*.pth
+*.onnx
+*.weights
+runs/
+datasets/
+data/images/
+data/videos/
+
+# OS
+.DS_Store
